@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INFORMATICA REX</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<video autoplay muted loop id="videoFondo">
+    <source src="https://raw.githubusercontent.com/martinezelvis31032005-dotcom/VIDEO/59ca1c9047fd78049be32a59ba713bc475d2060b/vid.mp4" type="video/mp4">
+</video>
+
+<div class="overlay"></div>
+
+<header>
+    <nav class="menu">
+        <h1 class="logo">👾 INFORMATICA REX</h1>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">☰</label>
+
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="inicio" class="seccion inicio">
+    <h2>Soluciones Tecnológicas</h2>
+    <p>Innovación, seguridad y desarrollo digital</p>
+    <a href="#servicios" class="btn">Ver Servicios</a>
+</section>
+
+<section id="servicios" class="seccion">
+    <h2>Servicios</h2>
+    <div class="cards">
+        <div class="card">💻 Soporte Técnico</div>
+        <div class="card">🔐 Ciberseguridad</div>
+        <div class="card">🌐 Desarrollo Web</div>
+    </div>
+</section>
+
+<section id="galeria" class="seccion">
+    <h2>Galería</h2>
+    <div class="galeria">
+        <img src="https://raw.githubusercontent.com/martinezelvis31032005-dotcom/VIDEO/9682545cbc38aa81dae5d68422ac4300a480dbe3/imagen2.png">
+        <img src="https://raw.githubusercontent.com/martinezelvis31032005-dotcom/VIDEO/9682545cbc38aa81dae5d68422ac4300a480dbe3/imagen3.png">
+        <img src="https://raw.githubusercontent.com/martinezelvis31032005-dotcom/VIDEO/9682545cbc38aa81dae5d68422ac4300a480dbe3/imagen1.png">
+    </div>
+</section>
+
+<section id="contacto" class="seccion">
+    <h2>Contacto</h2>
+
+    <form class="formulario">
+    <input type="text" placeholder="Nombre" required>
+    <input type="email" placeholder="Correo" required>
+    <input type="text" placeholder="Dirección" required>
+    <textarea placeholder="Mensaje" required></textarea>
+
+    <button type="submit">Enviar</button>
+</form>
+
+<div class="respuesta">
+    <p>✔ Los datos han sido enviados</p>
+</div>
+</section>
+
+<footer>
+    <p>© INF-2026</p>
+</footer>
+<script>
+document.querySelector(".formulario").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    document.querySelector(".respuesta").style.display = "block";
+});
+</script>
+
+</body>
+</html>
